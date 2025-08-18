@@ -1,11 +1,11 @@
 import React from "react"
-import MyTable from "./MyTable"
+import UserDetailsModal from "./UserDetailsModal"
 
 function App() {
 
   return (
     <>
-     <MyTable/>
+     <UserDetailsModal/>
     </>
   )
 }
